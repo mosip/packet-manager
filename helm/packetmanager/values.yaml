@@ -220,7 +220,13 @@ updateStrategy:
 ##   - name: FOO
 ##     value: "bar"
 ##
-extraEnvVars: []
+## MOSIP_GLOBAL_END_POINTS: AuthFilter ignore list (kube-probe / Prometheus hit actuator without a JWT).
+## SPRING_CLOUD_LOADBALANCER_ENABLED: TokenHelper WebClient must use K8s DNS, not client-side LB.
+extraEnvVars:
+  - name: MOSIP_GLOBAL_END_POINTS
+    value: "/actuator/**,/**/actuator/**,/**/swagger-ui/**,/**/v3/api-docs/**,/**/error**,/favicon.ico"
+  - name: SPRING_CLOUD_LOADBALANCER_ENABLED
+    value: "false"
 ## ConfigMap with extra environment variables that used
 ##
 extraEnvVarsCM:
