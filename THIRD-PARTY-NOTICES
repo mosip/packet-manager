@@ -4,7 +4,7 @@ This project includes third-party packages that are distributed under various op
 
 ================================================================================
 Package: MOSIP Kernel – CBEFF Util API
-Version: 1.3.0-SNAPSHOT
+Version: 1.3.1
 License: MPL-2.0 (Inferred from project’s official repository)
 Homepage: https://mosip.io
 ================================================================================
@@ -88,7 +88,7 @@ Homepage: https://mosip.io
 
 ================================================================================
 Package: MOSIP Commons – Khazana
-Version: 1.3.0-SNAPSHOT
+Version: 1.4.0-SNAPSHOT
 License: MPL-2.0 (Inferred)
 Homepage: https://mosip.io
 ================================================================================
@@ -102,7 +102,7 @@ Homepage: https://mosip.io
 
 ================================================================================
 Package: MOSIP Biometrics API
-Version: 1.3.0-SNAPSHOT
+Version: 1.3.1
 License: MPL-2.0 (Inferred)
 Homepage: https://mosip.io
 ================================================================================
@@ -158,7 +158,7 @@ Homepage: https://spring.io/projects/spring-boot
 
 ================================================================================
 Package: Springfox Swagger2
-Version: 2.9.2
+Version: 2.10.0
 License: Apache License 2.0
 Homepage: https://github.com/springfox/springfox
 ================================================================================
@@ -207,7 +207,7 @@ Homepage: https://spring.io/projects/spring-security
 
 ================================================================================
 Package: Springfox Swagger UI
-Version: 2.9.2
+Version: 2.10.0
 License: Apache License 2.0
 Homepage: https://github.com/springfox/springfox
 ================================================================================
@@ -303,5 +303,26 @@ License: MIT License (Inferred)
 Homepage: https://github.com/mosip/kattu
 ================================================================================
 
-Full license texts and additional details for each of the above packages are available in the license/ directory of this repository. Please refer to those files or the original source of each package for complete legal terms and conditions.
+================================================================================
+Package: ClassGraph
+Version: 4.1.7
+License: MIT License
+Homepage: https://github.com/classgraph/classgraph
+================================================================================
+
+================================================================================
+Package: Java Multibase
+Version: 1.1.1
+License: MIT License
+Homepage: https://github.com/multiformats/java-multibase
+================================================================================
+
+================================================================================
+Package: FindBugs Annotations
+Version: 3.0.1
+License: LGPL-2.1-or-later AND CC-BY-2.5
+Homepage: http://findbugs.sourceforge.net/
+================================================================================
+
+Full license texts and additional details for each of the above packages are available in the licenses/ directory of this repository. Please refer to those files or the original source of each package for complete legal terms and conditions.
 Footer
